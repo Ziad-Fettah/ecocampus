@@ -41,7 +41,10 @@ puis de lancer `publier.sh`. Aucun script n'est à modifier.
 
 Ligne crontab pour publier tous les lundis à 7 h :
 
+    0 7 * * 1 /home/sscar/devops/ecocampus/scripts/publier.sh >> /home/sscar/publier.log 2>&1
+
 ## Équipe
-Ziad Fettah
-Adil Jeddi
-Mostafa Otky
+
+- Ziad Fettah
+- Adil Jeddi
+- Mostafa Otky
